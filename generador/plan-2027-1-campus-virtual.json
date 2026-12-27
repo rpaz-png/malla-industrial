@@ -1,0 +1,1322 @@
+[
+{
+"nivel": 5,
+"sec": "obl",
+"code": "ECO204",
+"name": "ECONOMÍA GENERAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 4.5,
+"reqs": [
+"70.00 créditos aprobados"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "MEC266",
+"name": "DIBUJO MECÁNICO",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.75,
+"reqs": [
+"1ING02"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "1EST21",
+"name": "ANÁLISIS CUANTITATIVO PARA LA TOMA DE DECISIONES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.75,
+"reqs": [
+"EST145"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "1IND44",
+"name": "GESTIÓN EMPRESARIAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"70.00 créditos aprobados"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "1IND45",
+"name": "CONTROL ESTADÍSTICO DE CALIDAD",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"{1EST21}",
+"1IND65"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "1INF23",
+"name": "INTRODUCCIÓN A LA PROGRAMACIÓN",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1IND65"
+]
+},
+{
+"nivel": 5,
+"sec": "obl",
+"code": "1MEC39",
+"name": "INTRODUCCIÓN A LA TERMODINÁMICA",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.5,
+"reqs": [
+"1FIS04",
+"1MAT07",
+"1QUI02"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "IND231",
+"name": "INGENIERÍA ECONÓMICA",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"80.00 créditos aprobados"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "ING217",
+"name": "RESISTENCIA DE MATERIALES 1A",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"1IND64",
+"{MEC266}",
+"1MAT23"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "MEC245",
+"name": "LABORATORIO DE TERMODINÁMICA GENERAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 1.0,
+"reqs": [
+"1MEC39"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "1IND46",
+"name": "HABILIDADES DIRECTIVAS",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1IND44"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "1IND47",
+"name": "MODELOS DETERMINÍSTICOS",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"1EST21"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "1IND48",
+"name": "ANALYTICS 1",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1INF23",
+"1EST21"
+]
+},
+{
+"nivel": 6,
+"sec": "obl",
+"code": "1IND49",
+"name": "FUNDAMENTOS DE LA CADENA DE SUMINISTROS Y OPERACIONES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 4.0,
+"reqs": [
+"(1IND45)"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "IDM201",
+"name": "IDIOMA EXTRANJERO",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 0.0,
+"reqs": []
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "IEE272",
+"name": "ELECTRICIDAD INDUSTRIAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.5,
+"reqs": [
+"1FIS06"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "IND270",
+"name": "PROCESOS INDUSTRIALES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1MEC39"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "IND275",
+"name": "CONTROL DE GESTIÓN INDUSTRIAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 4.5,
+"reqs": [
+"IND231",
+"ECO204"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "1IND50",
+"name": "GESTIÓN DEL TALENTO HUMANO",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1IND46"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "1IND52",
+"name": "DISEÑO DE LA CADENA DE SUMINISTROS Y OPERACIONES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 4.0,
+"reqs": [
+"1IND45",
+"(1IND49)"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "1MEC07",
+"name": "INGENIERÍA DE MATERIALES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1FIS04",
+"1QUI02"
+]
+},
+{
+"nivel": 7,
+"sec": "obl",
+"code": "1MEC09",
+"name": "TALLER DE PROCESOS DE MANUFACTURA",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 1.0,
+"reqs": [
+"{ING217}"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "IND277",
+"name": "LABORATORIO DE PROCESOS INDUSTRIALES",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 1.0,
+"reqs": [
+"(IND270)"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "IND283",
+"name": "MERCADOTECNIA INDUSTRIAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"1IND44",
+"1EST21"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "1IND43",
+"name": "PRÁCTICA SUPERVISADA PREPROFESIONAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 0.5,
+"reqs": [
+"130.00 créditos aprobados"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "1IND59",
+"name": "SIMULACIÓN",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"1IND47"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "1MEC10",
+"name": "PROCESOS DE MANUFACTURA",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"{1MEC07}",
+"1MEC09",
+"MEC266"
+]
+},
+{
+"nivel": 8,
+"sec": "obl",
+"code": "2IND99",
+"name": "LABORATORIO DE OPERACIONES Y CADENA DE SUMINISTRO",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 1.5,
+"reqs": [
+"1IND52"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "IND318",
+"name": "GESTIÓN AMBIENTAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.5,
+"reqs": [
+"{IND277}",
+"IND270"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "1IND54",
+"name": "AUTOMATIZACIÓN E INDUSTRIA 4.0",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 4.0,
+"reqs": [
+"IEE272",
+"1MEC10"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "1IND55",
+"name": "PROYECTO DE MEJORA",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.0,
+"reqs": [
+"[1IND59]",
+"2IND99"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "1IND56",
+"name": "PROYECTO DE INGENIERÍA INDUSTRIAL 1",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 2.0,
+"reqs": [
+"{1IND43}",
+"{1IND55}",
+"[1IND91]"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "1IND61",
+"name": "ANÁLISIS Y DISEÑO DE SISTEMAS",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"2IND99"
+]
+},
+{
+"nivel": 9,
+"sec": "obl",
+"code": "1IND91",
+"name": "ELABORACIÓN Y EVALUACIÓN DE PROYECTOS",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.75,
+"reqs": [
+"IND275",
+"IND283",
+"1IND52",
+"{IND318}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND201",
+"name": "ÉTICA PROFESIONAL EN INGENIERÍA INDUSTRIAL",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"{1IND91}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND57",
+"name": "GESTIÓN DE LA INNOVACIÓN",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND58",
+"name": "PROYECTO DE INGENIERÍA INDUSTRIAL 2",
+"tipo": "OBLIGATORIO (OBL)",
+"cr": 3.0,
+"reqs": [
+"1IND56"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "DER348",
+"name": "LEGISLACIÓN EMPRESARIAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"160.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "GEM358",
+"name": "RESPONSABILIDAD SOCIAL Y RELACIONES COMUNITARIAS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"{IND318}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND213",
+"name": "INGENIERÍA DE PLANTAS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"1IND65"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND237",
+"name": "INGENIERÍA DE SERVICIOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND52"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND297",
+"name": "LABORATORIO DE SISTEMAS INTEGRADOS DE PRODUCCIÓN",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 1.0,
+"reqs": [
+"1IND52"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND327",
+"name": "PLANEAMIENTO ESTRATÉGICO",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND341",
+"name": "ORGANIZACIÓN Y MÉTODOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"160.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND345",
+"name": "DATA MINING",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1EST21",
+"{1IND61}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND347",
+"name": "GESTIÓN DE LA CADENA DE SUMINISTRO",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND350",
+"name": "PLAN DE NEGOCIOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND352",
+"name": "PROCESOS DE DECISIÓN",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"1IND47",
+"1EST21"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND353",
+"name": "SEIS SIGMA",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND354",
+"name": "SIMULACIÓN AVANZADA",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND59"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND361",
+"name": "GESTIÓN DE RECURSOS HUMANOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND46"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND362",
+"name": "MANTENIMIENTO INDUSTRIAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"{IND270}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND363",
+"name": "GESTIÓN DE LA CALIDAD",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND52"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND364",
+"name": "INGENIERÍA DEL PRODUCTO",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND366",
+"name": "NEGOCIOS ELECTRÓNICOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"IND283"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND367",
+"name": "CREATIVIDAD E INNOVACIÓN",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND369",
+"name": "GESTIÓN DEL CONOCIMIENTO",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND370",
+"name": "FINANZAS Y NEGOCIOS INTERNACIONALES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"IND275"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND371",
+"name": "MERCADO DE CAPITALES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"IND275"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND372",
+"name": "TEMAS DE FINANZAS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND373",
+"name": "DESARROLLO EMPRENDEDOR",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.5,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND374",
+"name": "TEMAS DE INVESTIGACIÓN DE OPERACIONES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND375",
+"name": "TEMAS DE GESTIÓN",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND376",
+"name": "TEMAS DE OPERACIONES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND377",
+"name": "TEMAS DE TECNOLOGÍA INDUSTRIAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND378",
+"name": "ERGONOMÍA INDUSTRIAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND57",
+"1IND45"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND379",
+"name": "MANUFACTURA ESBELTA",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND380",
+"name": "INNOVACIÓN DE PRODUCTOS Y PROCESOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND382",
+"name": "DERIVADOS FINANCIEROS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"IND275"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND383",
+"name": "TEORÍA DE PORTAFOLIOS Y ANÁLISIS DE INVERSIONES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"IND275"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND401",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 1",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND402",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 2",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND403",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 3",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND404",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 4",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "IND405",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 5",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "INF229",
+"name": "TECNOLOGÍAS DE INFORMACIÓN",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"{1IND61}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "ING320",
+"name": "ANÁLISIS AMBIENTAL DEL CICLO DE VIDA DE LOS PRODUCTOS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1CIV89",
+"name": "ECONOMÍA ECOLÓGICA Y SOSTENIBLE",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"{IND318}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IAS26",
+"name": "ECOLOGÍA INDUSTRIAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"{IND318}"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND01",
+"name": "GESTIÓN DE LA INNOVACIÓN Y LA TECNOLOGÍA",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"?Cred.en Especialidad : 170.00"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND39",
+"name": "LOGÍSTICA HUMANITARIA",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"110.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND40",
+"name": "SEMINARIO INTERNACIONAL EN CIENCIA E INGENIERÍA 1",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 1.0,
+"reqs": [
+"110.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND41",
+"name": "SEMINARIO INTERNACIONAL EN CIENCIA E INGENIERÍA 2",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 1.0,
+"reqs": [
+"110.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND42",
+"name": "SEMINARIO INTERNACIONAL EN CIENCIA E INGENIERÍA 3",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 1.0,
+"reqs": [
+"110.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND66",
+"name": "DESAFÍO Y MEJORA DE PROCESOS ORGANIZACIONALES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": [
+"1IND55"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND92",
+"name": "LOGÍSTICA INTERNACIONAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND49"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND93",
+"name": "EXCELENCIA OPERACIONAL",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"?Cred.en Especialidad : 170.00"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND94",
+"name": "PEOPLE AND SOCIAL NETWORK ANALYTICS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND51"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND95",
+"name": "SUPPLY CHAIN ANALYTICS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND51"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1IND96",
+"name": "MARKETING ANALYTICS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND51"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "1ND001",
+"name": "DISEÑO DE CADENA DE VALOR SOSTENIBLE PARA PRODUCTOS TRADICIONALES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"?Cred.en Especialidad : 170.00"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "2IND90",
+"name": "ACTIVIDADES EXTRACURRICULARES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": [
+"?Cred.en Especialidad : 120.00"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "2IND93",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 6",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "2IND94",
+"name": "ELECTIVO PARA INGENIERÍA INDUSTRIAL 7",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": []
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "2IND95",
+"name": "DATA TRANSLATION AND STORYTELLING",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"1IND51"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "2IND96",
+"name": "ESTUDIO INDEPENDIENTE",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": [
+"?Cred.en Especialidad : 120.00"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND47",
+"name": "ANALÍTICA E INTELIGENCIA ARTIFICIAL PARA LA TOMA DE DECISIONES",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND48",
+"name": "TEMAS DE OPERACIONES 1",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND49",
+"name": "TEMAS DE OPERACIONES 2",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND50",
+"name": "TEMAS DE GESTIÓN 1",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND51",
+"name": "TEMAS DE GESTIÓN 2",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 3.0,
+"reqs": [
+"170.00 créditos aprobados"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "3IND52",
+"name": "INGENIERÍA DE PLANTAS",
+"tipo": "ELECTIVO DE LA ESPECIALIDAD (EES)",
+"cr": 2.0,
+"reqs": [
+"1IND52",
+"?FORMACION COMPLEMENTARIA (CFC)",
+"?Clave",
+"?Nombre del curso",
+"?Tipo de curso",
+"?Área académica",
+"?Tipo estudios",
+"?Créditos",
+"?Requisitos"
+]
+},
+{
+"nivel": 10,
+"sec": "obl",
+"code": "HUM401",
+"name": "ELECTIVO DE FORMACIÓN COMPLEMENTARIA",
+"tipo": "FORMACION COMPLEMENTARIA (CFC)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO A",
+"code": "1IND51",
+"name": "ANALYTICS 2",
+"tipo": "ELECTIVO TIPO A (E-A)",
+"cr": 3.0,
+"reqs": [
+"1IND48"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO A",
+"code": "3IND56",
+"name": "ANALÍTICA PARA LA TOMA DE DECISIONES",
+"tipo": "ELECTIVO TIPO A (E-A)",
+"cr": 3.0,
+"reqs": [
+"1IND48",
+"[1IND43]"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO B",
+"code": "IND604",
+"name": "SISTEMAS DE PRODUCCIÓN",
+"tipo": "ELECTIVO TIPO B (E-B)",
+"cr": 3.0,
+"reqs": [
+"1IND49",
+"(1IND52)",
+"[2IND99]",
+"[1IND43]"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO B",
+"code": "2IND97",
+"name": "DINÁMICA DE LA CADENA DE SUMINISTRO",
+"tipo": "ELECTIVO TIPO B (E-B)",
+"cr": 3.0,
+"reqs": [
+"1IND49",
+"(1IND52)",
+"[2IND99]"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO C",
+"code": "IND606",
+"name": "ANÁLISIS FINANCIERO",
+"tipo": "ELECTIVO TIPO C (E-C)",
+"cr": 3.0,
+"reqs": [
+"IND275",
+"[1IND43]"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO C",
+"code": "2IND98",
+"name": "FINANZAS INDUSTRIALES 1",
+"tipo": "ELECTIVO TIPO C (E-C)",
+"cr": 3.0,
+"reqs": [
+"IND275"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO D",
+"code": "IND328",
+"name": "GESTIÓN DE PROYECTOS",
+"tipo": "ELECTIVO TIPO D (E-D)",
+"cr": 3.0,
+"reqs": [
+"{1IND91}"
+]
+},
+{
+"nivel": null,
+"sec": "ELECTIVO TIPO D",
+"code": "IND611",
+"name": "GESTIÓN DE PROYECTOS",
+"tipo": "ELECTIVO TIPO D (E-D)",
+"cr": 3.0,
+"reqs": [
+"1IND91",
+"[1IND43]"
+]
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "TEO240",
+"name": "TEOLOGÍA 2",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1HUM74",
+"name": "TEMAS LIBRES EN HUMANIDADES 1",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1HUM75",
+"name": "TEMAS LIBRES EN HUMANIDADES 2",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1HUM78",
+"name": "TEMAS LIBRES INTERDISCIPLINARIOS 1",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1HUM79",
+"name": "TEMAS LIBRES INTERDISCIPLINARIOS 2",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 3.0,
+"reqs": []
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1ING18",
+"name": "ACTIVIDADES EXTRACURRICULARES 1",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 1.0,
+"reqs": [
+"?Cred.en Especialidad : 120.00"
+]
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1ING19",
+"name": "ACTIVIDADES EXTRACURRICULARES 2",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 1.0,
+"reqs": [
+"?Cred.en Especialidad : 120.00"
+]
+},
+{
+"nivel": null,
+"sec": "ELD",
+"code": "1ING20",
+"name": "ACTIVIDADES EXTRACURRICULARES 3",
+"tipo": "LIBRE DISPONIBILIDAD (ELD)",
+"cr": 1.0,
+"reqs": [
+"?Cred.en Especialidad : 120.00"
+]
+}
+]

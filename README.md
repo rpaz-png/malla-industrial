@@ -90,8 +90,7 @@ al compartir el enlace muestren la malla.
 > `lay_51.json` (variable `LAYFIX`). Se parte del orden de la malla 2026-2 para que los cursos
 > queden donde los alumnos ya los conocen. `integrar2027.py` toma el `index.html` anterior y
 > reemplaza la malla de Facultad por las dos rutas; `exportar.py` saca los PNG.
-> `check2027.py` da **0 cruces** en la ruta 5+1 y **2 cruces** en la ruta pregrado (los dos
-> requisitos de 1IND49 y 1IND52 hacia 2IND97 y 2IND99), con **0 colisiones** en ambas.
+> `check2027.py` da **0 cruces** y **0 colisiones** en las dos rutas.
 >
 > ```bash
 > cd generador
@@ -102,8 +101,9 @@ al compartir el enlace muestren la malla.
 > python3 exportar.py ../index.html
 > ```
 >
-> Requisitos de 2IND97, 2IND98 y 2IND99: se usan los de los cursos que reemplazan (1IND53 e
-> IND284) hasta que se publique el plan 2027-1 completo.
+> Los requisitos salen del plan de estudios 2027-1 publicado en el Campus Virtual PUCP
+> ("36 - Desde 2027-1"), guardado en `plan-2027-1-campus-virtual.json`. Códigos del Campus:
+> 07 = aprobado, 05 = [ ] aprobado o simultáneo, 06 = ( ) nota 08 o más, 04 = { } cursado o simultáneo.
 
 Solo necesitas Python 3 (sin librerías externas) y Playwright con un Chromium para exportar
 los PNG. Para cambiar el plan, edita `COMUNES` y `RUTAS` al inicio de `malla2027.py`. Cada curso es
@@ -132,7 +132,7 @@ alto se queda con el carril más a la izquierda y los cruces inevitables quedan 
 en vez de dos líneas que corren pegadas.
 
 `check2027.py` reconstruye los trazados del SVG y comprueba la intersección segmento a segmento:
-0 colisiones en las dos rutas, 0 cruces en la ruta 5+1 y 2 en la ruta pregrado.
+0 cruces y 0 colisiones en las dos rutas.
 
 ---
 
